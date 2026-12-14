@@ -1,0 +1,2 @@
+Letakkan file nutrition.csv dari dataset Kaggle di folder ini.
+Path yang diharapkan: data/nutrition.csv
